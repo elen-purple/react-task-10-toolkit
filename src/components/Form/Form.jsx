@@ -32,6 +32,7 @@ export const Form = () => {
             alert(
               `${e.currentTarget.elements.name.value} is alredy in contacts`,
             );
+            return;
           }
           dispatch(
             addTask({

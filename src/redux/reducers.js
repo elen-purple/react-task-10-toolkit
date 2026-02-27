@@ -1,32 +1,24 @@
-import { combineReducers } from "redux";
+import { createReducer } from "@reduxjs/toolkit";
 
 const contactsInitialState = [];
+
 const filterInitialState = "";
 
-const contactsReducer = (state = contactsInitialState, action) => {
-  switch (action.type) {
-    case "tasks/deleteTask": {
-      return state.filter(({ id }) => id !== action.payload);
-    }
-    case "tasks/addTask": {
-      return [...state, action.payload];
-    }
-    default:
-      return state;
-  }
-};
+export const contactsReducer = createReducer(
+  contactsInitialState,
+  (builder) => {
+    builder
+      .addCase("tasks/deleteTask", (state, action) => {
+        return state.filter(({ id }) => id !== action.payload);
+      })
+      .addCase("tasks/addTask", (state, action) => {
+        return [...state, action.payload];
+      });
+  },
+);
 
-const filterReducer = (state = filterInitialState, action) => {
-  switch (action.type) {
-    case "filter/filterTasks": {
-      return action.payload;
-    }
-    default:
-      return state;
-  }
-};
-
-export const rootReducer = combineReducers({
-  contacts: contactsReducer,
-  filter: filterReducer,
+export const filterReducer = createReducer(filterInitialState, (builder) => {
+  builder.addCase("filter/filterTasks", (state, action) => {
+    return action.payload;
+  });
 });

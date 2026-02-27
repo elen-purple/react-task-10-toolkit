@@ -1,20 +1,5 @@
-export const filterTasks = (text) => {
-  return {
-    type: "filter/filterTasks",
-    payload: text,
-  };
-};
+import { createAction } from "@reduxjs/toolkit";
 
-export const deleteTask = (id) => {
-  return {
-    type: "tasks/deleteTask",
-    payload: id,
-  };
-};
-
-export const addTask = (task) => {
-  return {
-    type: "tasks/addTask",
-    payload: task,
-  };
-};
+export const filterTasks = createAction("filter/filterTasks");
+export const deleteTask = createAction("tasks/deleteTask");
+export const addTask = createAction("tasks/addTask");
