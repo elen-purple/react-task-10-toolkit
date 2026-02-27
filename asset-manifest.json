@@ -1,11 +1,11 @@
 {
   "files": {
-    "main.js": "/react-task-10/static/js/main.68a52cbc.js",
-    "static/media/phone.png": "/react-task-10/static/media/phone.b849744b1adb27a6c7a5.png",
-    "index.html": "/react-task-10/index.html",
-    "main.68a52cbc.js.map": "/react-task-10/static/js/main.68a52cbc.js.map"
+    "main.js": "/react-task-10-toolkit/static/js/main.f7be0a2b.js",
+    "static/media/phone.png": "/react-task-10-toolkit/static/media/phone.b849744b1adb27a6c7a5.png",
+    "index.html": "/react-task-10-toolkit/index.html",
+    "main.f7be0a2b.js.map": "/react-task-10-toolkit/static/js/main.f7be0a2b.js.map"
   },
   "entrypoints": [
-    "static/js/main.68a52cbc.js"
+    "static/js/main.f7be0a2b.js"
   ]
 }
